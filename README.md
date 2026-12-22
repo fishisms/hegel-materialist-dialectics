@@ -83,7 +83,7 @@ This work is a synthesis built on two earlier skills and on a wide body of prima
 - **Marx** — *Economic and Philosophic Manuscripts of 1844* (alienated labour), *Capital* vol. 1, the *Grundrisse* introduction, *The German Ideology*, and other texts in the *Marx–Engels Collected Works* (Chinese edition).
 - **Lenin** — *Philosophical Notebooks* ("On the question of dialectics", "The elements of dialectics"), *Materialism and Empirio-criticism*, *Imperialism, the Highest Stage of Capitalism*.
 - **Western Marxism and critical theory** — Lukács, *History and Class Consciousness*; Althusser, *On the Reproduction of Capitalism*; Adorno, *Negative Dialectics*; Merleau-Ponty, *Adventures of the Dialectic*.
-- **Slavoj Žižek** — *For They Know Not What They Do: Enjoyment as a Political Factor* (2nd ed.), notably the Foreword "Enjoyment within the Limits of Reason Alone" for the four moments of the Hegelian dialectic (the fourth as "vanishing mediator", the subject that "counts for nothing").
+- **Slavoj Žižek** — *For They Know Not What They Do: Enjoyment as a Political Factor* (2nd ed., Verso 2023), read in full: the Foreword, chs. 3–5 ("Hegelian Llanguage", "On the Other", "All's Well That Ends Well?", notably "Why should a dialectician learn to count to four?" and "…vanishing mediators"), ch. 6, the endnotes and index. Žižek reads Hegel through Lacan; the "fourth" as the subject/void is his reading, not Hegel's own words. See the caveats in SKILL.md §2.5.
 - **Perspective research** — the `hegel-perspective/references/` folder: the skill's six-dimension research notes, source ledger, and primary extracts. See that folder for links to the original public sources.
 
 ### What is not included
